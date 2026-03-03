@@ -1,0 +1,156 @@
+/* Overlay Background */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.55);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+  z-index: 1000;
+
+  animation: fadeIn 0.2s ease-in-out;
+}
+
+/* Modal Box */
+.modal-box {
+  background: #ffffff;
+  width: 550px;
+  max-height: 85vh;
+  overflow-y: auto;
+
+  padding: 30px;
+  border-radius: 14px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+
+  animation: slideUp 0.25s ease;
+}
+
+/* Title */
+.modal-box h2 {
+  margin-bottom: 10px;
+}
+
+/* Input */
+.modal-box input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.modal-box input:focus {
+  border-color: #4a6cf7;
+  box-shadow: 0 0 0 2px rgba(74, 108, 247, 0.15);
+}
+
+/* Textarea */
+.modal-box textarea {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  min-height: 180px;
+  resize: vertical;
+  font-size: 15px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.modal-box textarea:focus {
+  border-color: #4a6cf7;
+  box-shadow: 0 0 0 2px rgba(74, 108, 247, 0.15);
+}
+
+/* Buttons container */
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* Buttons */
+.modal-actions button {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.2s ease;
+}
+
+/* Save Button */
+.modal-actions button:first-child {
+  background: #4a6cf7;
+  color: white;
+}
+
+.modal-actions button:first-child:hover {
+  background: #3a57d0;
+}
+
+/* Cancel Button */
+.modal-actions button:last-child {
+  background: #e5e5e5;
+}
+
+.modal-actions button:last-child:hover {
+  background: #d6d6d6;
+}
+
+/* Dark Mode Support */
+body.dark .modal-box {
+  background: #1e1e1e;
+  color: white;
+}
+
+body.dark .modal-box input,
+body.dark .modal-box textarea {
+  background: #2a2a2a;
+  color: white;
+  border: 1px solid #444;
+}
+
+body.dark .modal-actions button:last-child {
+  background: #333;
+  color: white;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .modal-box {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .modal-box textarea {
+    min-height: 140px;
+  }
+}

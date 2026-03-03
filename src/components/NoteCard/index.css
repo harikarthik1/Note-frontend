@@ -1,0 +1,18 @@
+.note-card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  border: 1px solid #334155;
+  transition: 0.2s ease;
+}
+
+.note-card h3 {
+  color: #f1f5f9;
+}
+
+.note-card:hover {
+  transform: translateY(-4px);
+  border-color: #3b82f6;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+}

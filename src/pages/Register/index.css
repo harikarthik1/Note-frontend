@@ -1,0 +1,38 @@
+.register-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.register-box {
+  background: #1e293b;
+  padding: 40px;
+  width: 350px;
+  border-radius: 12px;
+  border: 1px solid #334155;
+
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.register-box input {
+  background: #0f172a;
+  color: white;
+  border: 1px solid #334155;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.register-box button {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.register-box button:hover {
+  background: #2563eb;
+}
